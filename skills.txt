@@ -1,0 +1,7 @@
+
+phython
+sql
+AWS
+Machine Learning
+Pandas
+Cloud Computing
